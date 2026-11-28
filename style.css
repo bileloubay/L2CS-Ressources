@@ -7,7 +7,8 @@
 @import url('CSS/stylo.css');
 @import url('CSS/tables.css');
 @import url('CSS/titres.css');
-@import url('CSS/Subject.css');
+
+@import url('Subject.css');
 
 
 *{
@@ -52,24 +53,17 @@ pad{
 
 
 
-
-remarque{
-    display: block;
-    color: orangered;
-    font-weight: bold;
-}
-
-a-retenir{
-    display: block;
-    color: rgb(173, 60, 60);
-    font-weight: bold;
-}
-
 main-text{
     display: block;
     text-align: center;
+    margin-block: 40px;
+
 }
 
 main-content{
-    display: block;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
 }

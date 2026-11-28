@@ -1,0 +1,119 @@
+main-subject-container{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    height: 200px;
+    padding: 10px;
+    background-color: rgba(0, 112, 250, 0.156);
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+main-subject-title{
+    display: block;
+    padding-top: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+main-subject-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex: 1;
+    min-height: 0;
+    padding: 10px;
+    border-radius: 12px;
+    
+    width: 100%;
+    background-color: rgba(0, 187, 255, 0.059);
+
+    &>img{
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: cover;
+    }
+}
+
+
+
+subject-body{
+    display: block;
+    margin-top: 20px;
+    padding-inline: 10px;
+}
+
+subject-title{
+    display: block;
+    cursor: pointer;
+    text-align: center;
+    font-size: 30px;
+    font-family: cursive;
+    font-weight: bold;
+    padding-inline: 5px;
+    margin-block: 10px;
+
+}
+
+subject-logo{
+    display: block;
+    text-align: center;
+
+    width: 25%;
+    padding-inline: 5px;
+    margin-inline: auto;
+    margin-bottom: 30px;
+    &>img{
+        max-width: 100%;
+        max-height: 300px;
+    }
+}
+
+subject-section{
+    display: block;
+    cursor: pointer;
+    /* background-color: #fff; */
+    /* padding-inline: 5px; */
+    margin-block: 20px;
+    background-color: rgba(1, 99, 112, 0.09);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+subject-expander{
+    display: block;
+    position: absolute;
+    /* bottom: 0; */
+    right: 10px;
+    /* background-color: red; */
+    text-align: center;
+    font-size: 18px;
+    
+}
+
+subject-section{
+    /* background-color: #fff; */
+    display: block;
+}
+
+subject-section-title{
+    box-sizing: border-box;
+    position: relative;
+    display: block;
+    cursor: pointer;
+    border-bottom: 2px solid;
+    /* background-color: #fff; */
+    /* margin-block: 10px; */
+    padding: 10px;
+}
+
+subject-section-body{
+    display: none;
+    width: fit-content;
+    text-align: center;
+    padding-inline: 5px;
+    margin-block: 10px;
+    padding: 10px;
+    padding-bottom: 20px;
+}
